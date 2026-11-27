@@ -1,0 +1,7 @@
+pysnmp==4.4.12
+pyasn1==0.4.8
+pyasn1-modules==0.2.8
+routeros-api==0.17.0
+paramiko==3.4.0
+tabulate==0.9.0
+colorama==0.4.6

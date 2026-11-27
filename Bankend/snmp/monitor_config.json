@@ -1,0 +1,208 @@
+{
+  "routers": {
+    "192.168.34.1": {
+      "olt_name": "LIMERIDGE ZTE",
+      "olt_ip": "192.168.34.12",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "sfp-sfpplus1",
+          "index": "19",
+          "type": "Ethernet",
+          "comment": "ToHQ"
+        },
+        {
+          "name": "ether7",
+          "index": "27",
+          "type": "Ethernet",
+          "comment": "Limeridge-Arcadia Secondary"
+        }
+      ],
+      "last_configured": "2026-08-25 21:28:14"
+    },
+    "192.168.35.1": {
+      "olt_name": "SOUNDCITY ZTE",
+      "olt_ip": "192.168.35.80",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "sfp-sfpplus1",
+          "index": "37",
+          "type": "Ethernet",
+          "comment": "Fiber2Mainone"
+        },
+        {
+          "name": "ether5",
+          "index": "28",
+          "type": "Ethernet",
+          "comment": "Link2Arcadia"
+        }
+      ],
+      "last_configured": "2026-08-25 21:29:46"
+    },
+    "192.168.31.1": {
+      "olt_name": "PGC ZTE",
+      "olt_ip": "192.168.31.12",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "vlan68",
+          "index": "29",
+          "type": "VLAN",
+          "comment": "\"\""
+        },
+        {
+          "name": "sfp-sfpplus4",
+          "index": "5",
+          "type": "Ethernet",
+          "comment": "WIOCC-L2-PGC"
+        },
+        {
+          "name": "vlan200",
+          "index": "30",
+          "type": "VLAN",
+          "comment": "\"\""
+        }
+      ],
+      "last_configured": "2026-08-25 21:31:05"
+    },
+    "192.168.45.1": {
+      "olt_name": "COOPVILLA  ZTE OLT",
+      "olt_ip": "192.168.45.12",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "ether1",
+          "index": "18",
+          "type": "Ethernet",
+          "comment": "Fiber2HQ"
+        },
+        {
+          "name": "ether10",
+          "index": "27",
+          "type": "Ethernet",
+          "comment": "Airfiber Link"
+        }
+      ],
+      "last_configured": "2026-08-25 21:53:26"
+    },
+    "192.168.43.1": {
+      "olt_name": "LEKKI COUNTY ZTE",
+      "olt_ip": "192.168.43.80",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "vlan79",
+          "index": "57",
+          "type": "VLAN",
+          "comment": "Lekkicounty-2-Southpoint"
+        },
+        {
+          "name": "vlan54",
+          "index": "37",
+          "type": "VLAN",
+          "comment": "Fiber-2-Scheme2"
+        },
+        {
+          "name": "sfp-sfpplus4",
+          "index": "42",
+          "type": "Ethernet",
+          "comment": "Secondary Fiber2HQ"
+        }
+      ],
+      "last_configured": "2026-08-25 21:55:12"
+    },
+    "192.168.47.1": {
+      "olt_name": "New Horizon",
+      "olt_ip": "192.168.47.2",
+      "section": "cdata_olts",
+      "interfaces": [
+        {
+          "name": "sfp-sfpplus1",
+          "index": "15",
+          "type": "Ethernet",
+          "comment": "Fiber2Soundcity"
+        },
+        {
+          "name": "vlan1754-NewHorizonByMainone",
+          "index": "14",
+          "type": "VLAN",
+          "comment": "\"\""
+        }
+      ],
+      "last_configured": "2026-08-25 21:57:08"
+    },
+    "192.168.51.1": {
+      "olt_name": "SKYMALL ZTE",
+      "olt_ip": "192.168.51.12",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "vlan66",
+          "index": "32",
+          "type": "VLAN",
+          "comment": "\"\""
+        },
+        {
+          "name": "vlan200",
+          "index": "36",
+          "type": "VLAN",
+          "comment": "\"\""
+        },
+        {
+          "name": "vlan1860ToMDXI-ViaWIOCCC",
+          "index": "40",
+          "type": "VLAN",
+          "comment": "\"\""
+        }
+      ],
+      "last_configured": "2026-08-25 21:57:55"
+    },
+    "192.168.46.1": {
+      "olt_name": "ARCADIA ZTE",
+      "olt_ip": "192.168.46.12",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "vlan1792",
+          "index": "19",
+          "type": "VLAN",
+          "comment": "\"\""
+        },
+        {
+          "name": "vlan50-Fibre2Limeridge",
+          "index": "22",
+          "type": "VLAN",
+          "comment": "\"\""
+        }
+      ],
+      "last_configured": "2026-08-25 21:59:13"
+    },
+    "192.168.52.1": {
+      "olt_name": "SOUTHPOINT ZTE OLT",
+      "olt_ip": "192.168.52.12",
+      "section": "olt_ips",
+      "interfaces": [
+        {
+          "name": "vlan85-Link-2-Limeridge",
+          "index": "34",
+          "type": "VLAN",
+          "comment": "SP-2-Limeridge"
+        },
+        {
+          "name": "vlan79",
+          "index": "33",
+          "type": "VLAN",
+          "comment": "Fiber-2-Lekkicounty"
+        },
+        {
+          "name": "vlan70",
+          "index": "24",
+          "type": "VLAN",
+          "comment": "Fiber-2-Scheme2"
+        }
+      ],
+      "last_configured": "2026-08-25 22:02:18"
+    }
+  }
+}
