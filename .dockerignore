@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Logs & runtime artifacts
+*.log
+megatron_*.log
+monitoring_report.json.tmp
+
+# Local secrets — never bake these into an image
+**/con.json
+**/tron.json
+**/.env
+**/*.pem
+**/*.key
+**/id_rsa*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Git
+.git/
+.gitignore
+
+# Docs
+README.md
+LICENSE.md
+*.md
+!Bankend/requirements.txt
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/

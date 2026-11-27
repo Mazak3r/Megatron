@@ -1,0 +1,35 @@
+services:
+  megatron:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: megatron:latest
+    container_name: megatron
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      TZ: "Africa/Lagos"
+    volumes:
+      # Secrets — mount read-only, never copy into the image
+      - ${HOME}/.minitron_token:/home/megatron/.minitron_token:ro
+      - ./Bankend/tron.json:/app/Bankend/tron.json:ro
+
+      # Persist logs so `docker logs` isn't the only record
+      - megatron_logs:/app/Bankend/logs
+
+      # Optional: live-mount config/data during development
+      # - ./Bankend/board_config.json:/app/Bankend/board_config.json:ro
+      # - ./Bankend/search_aliases.json:/app/Bankend/search_aliases.json:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    # Needed if your OLT/ONU plane is on the host network
+    # network_mode: host
+
+volumes:
+  megatron_logs:
