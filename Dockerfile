@@ -13,7 +13,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         gcc \
     && rm -rf /var/lib/apt/lists/*
 
-COPY Bankend/requirements.txt ./requirements.txt
+COPY Backend/requirements.txt ./requirements.txt
 
 # Build wheels once so the runtime image stays slim & reproducible
 RUN pip install --upgrade pip wheel \
@@ -44,25 +44,25 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # Install pre-built wheels
 COPY --from=builder /wheels /wheels
-COPY Bankend/requirements.txt ./Bankend/requirements.txt
-RUN pip install --no-cache-dir --no-index --find-links=/wheels -r Bankend/requirements.txt \
+COPY Backend/requirements.txt ./Backend/requirements.txt
+RUN pip install --no-cache-dir --no-index --find-links=/wheels -r Backend/requirements.txt \
  && rm -rf /wheels
 
 # Copy frontend + backend
 COPY index.html           ./index.html
-COPY Bankend/             ./Bankend/
+COPY Backend/             ./Backend/
 
 # The MiniTron token must be mounted at runtime, NOT baked in.
 # Mount it as: -v ~/.minitron_token:/home/megatron/.minitron_token:ro
 # Same for tron.json if it contains secrets:
-# Mount as:   -v $(pwd)/Bankend/tron.json:/app/Bankend/tron.json:ro
+# Mount as:   -v $(pwd)/Backend/tron.json:/app/Backend/tron.json:ro
 
 # Give the non-root user ownership of the app dir (logs are written here)
 RUN chown -R megatron:megatron /app
 
 USER megatron
 
-WORKDIR /app/Bankend
+WORKDIR /app/Backend
 
 EXPOSE 8000
 
