@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "input": "{'onl': 0, 'LOS': 0, 'pf': 0, 'ofl': 100, 'flags': {'JCU': 0, 'JWD': 0, 'HL': 0, 'MPI': 0, 'MST': 0}}",
+    "output": "There is a general downtime affecting the clients location. The PON Port is currently down."
+  },
+  {
+    "id": 2,
+    "input": "{'onl': 0, 'LOS': 0, 'pf': 0, 'ofl': 100, 'flags': {'JCU': 0, 'JWD': 0, 'HL': 0, 'MPI': 0, 'MST': 1}}",
+    "output": "There is a suspected MST/splitter issue affecting multiple clients. The PON Port is currently down."
+  },
+  {
+    "id": 3,
+    "input": "{'onl': 0, 'LOS': 0, 'pf': 0, 'ofl': 100, 'flags': {'JCU': 0, 'JWD': 0, 'HL': 0, 'MPI': 1, 'MST': 0}}",
+    "output": "There is a major port issue affecting the clients location. The PON Port is currently down."
+  },
+  {
+    "id": 4,
+    "input": "{'onl': 0, 'LOS': 100, 'pf': 0, 'ofl': 0, 'flags': {'JCU': 0, 'JWD': 0, 'HL': 0, 'MPI': 1, 'MST': 0}}",
+    "output": "All clients on this port are experiencing LOS. The PON Port is currently down."
+  },
+  {
+    "id": 5,
+    "input": "{'onl': 10, 'LOS': 80, 'pf': 10, 'ofl': 0, 'flags': {'JCU': 0, 'JWD': 0, 'HL': 0, 'MPI': 1, 'MST': 1}}",
+    "output": "Multiple clients are down with LOS and Power Failures. There is a suspected MST/splitter issue with major port impact."
+  }
+]

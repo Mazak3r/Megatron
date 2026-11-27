@@ -1,0 +1,129 @@
+{
+  "aliases": {
+    "goodnews": {
+      "type": "area",
+      "full_name": "Goodnews Estate",
+      "keywords": ["goodnews", "good news", "goodnews estate"],
+      "examples": ["Goodnews Estate", "Goodnews Estate/Silverland Estate"]
+    },
+    "victory park": {
+      "type": "area",
+      "full_name": "Victory Park Estate",
+      "keywords": ["victory park", "victory park estate", "victorypark"]
+    },
+    "lg1": {
+      "type": "area_keyword",
+      "description": "LG1 area - multiple locations",
+      "keywords": ["lg1", "lg 1", "lg-1"]
+    },
+    "lg2": {
+      "type": "area_keyword",
+      "description": "LG2 area - multiple locations",
+      "keywords": ["lg2", "lg 2", "lg-2"]
+    },
+    "lg3": {
+      "type": "area_keyword",
+      "description": "LG3 area - multiple locations",
+      "keywords": ["lg3", "lg 3", "lg-3"]
+    },
+    "lg4": {
+      "type": "area_keyword",
+      "description": "LG4 area - multiple locations",
+      "keywords": ["lg4", "lg 4", "lg-4"]
+    },
+    "lg5": {
+      "type": "area_keyword",
+      "description": "LG5 area - multiple locations",
+      "keywords": ["lg5", "lg 5", "lg-5"]
+    },
+    "hq": {
+      "type": "bts",
+      "full_name": "HQ",
+      "keywords": ["hq", "headquarters", "head quarter"]
+    },
+    "arcadia": {
+      "type": "bts",
+      "full_name": "ARCADIA",
+      "keywords": ["arcadia", "arcadia zte"]
+    },
+    "skymall": {
+      "type": "bts",
+      "full_name": "SKYMALL",
+      "keywords": ["skymall", "sky mall", "skymall zte"]
+    },
+    "limeridge": {
+      "type": "bts",
+      "full_name": "LIMERIDGE",
+      "keywords": ["limeridge", "lime ridge", "limeridge zte"]
+    },
+    "southpoint": {
+      "type": "bts",
+      "full_name": "SOUTHPOINT",
+      "keywords": ["southpoint", "south point", "southpointe"]
+    },
+    "scheme2": {
+      "type": "bts",
+      "full_name": "SCHEME2",
+      "keywords": ["scheme2", "scheme 2", "scheme-2"]
+    },
+    "lekki county": {
+      "type": "bts",
+      "full_name": "LEKKI COUNTY",
+      "keywords": ["county", "lekkicounty", "lekki county"]
+    },
+    "pgc": {
+      "type": "bts",
+      "full_name": "PGC",
+      "keywords": ["pgc", "pgc zte"]
+    }
+  },
+  "area_indicator_words": [
+    "serving",
+    "serves",
+    "serve",
+    "area",
+    "areas",
+    "estate",
+    "estates",
+    "park",
+    "garden",
+    "gardens",
+    "homes",
+    "court",
+    "courts",
+    "avenue",
+    "street",
+    "road",
+    "crescent",
+    "drive",
+    "close",
+    "layout",
+    "phase",
+    "community",
+    "residence",
+    "residences"
+  ],
+  "bts_indicator_words": [
+    "olt",
+    "router",
+    "link",
+    "running",
+    "connected",
+    "bts",
+    "equipment",
+    "device",
+    "hardware"
+  ],
+  "count_words": [
+    "how many",
+    "count",
+    "number of",
+    "total"
+  ],
+  "status_words": {
+    "down": "DOWN",
+    "up": "UP",
+    "all": "ALL",
+    "total": "ALL"
+  }
+}
