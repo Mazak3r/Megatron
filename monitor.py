@@ -23,10 +23,10 @@ BOARD_CONFIG_FILE = 'board_config.json'
 
 # Name mappings for special cases
 NAME_MAPPING = {
-    "scheme2 zte olt": "HQ",
-    "scheme 2 zte olt": "HQ",
-    "scheme2": "HQ",
-    "scheme 2": "HQ"
+    "Kronos zte olt": "HQ",
+    "Kronos zte olt": "HQ",
+    "Kronos": "HQ",
+    "Kronos": "HQ"
 }
 
 def load_config():
